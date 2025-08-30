@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forkfull Café - Menu</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #faf9f6; color: #333; }
+    header { background: #6c4c3f; color: white; padding: 20px; text-align: center; }
+    header h1 { margin: 0; }
+    nav { margin-top: 10px; }
+    nav a { margin: 0 15px; color: white; text-decoration: none; font-weight: bold; }
+    section { padding: 40px; }
+    h2 { text-align: center; margin-bottom: 20px; color: #6c4c3f; }
+    .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card { background: white; border-radius: 10px; padding: 20px; text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1); transition: transform 0.2s; }
+    .card:hover { transform: scale(1.05); }
+    .price { color: #e74c3c; font-weight: bold; margin-top: 10px; }
+    footer { background: #6c4c3f; color: white; text-align: center; padding: 15px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍴 Forkfull Café</h1>
+    <p>100% Pure Veg • Open 3PM - 3AM</p>
+    <nav>
+      <a href="#burgers">Burgers</a>
+      <a href="#fries">Fries</a>
+      <a href="#sandwiches">Sandwiches</a>
+      <a href="#wraps">Wraps</a>
+      <a href="#rice">Rice Bowls</a>
+      <a href="#main">Main Course</a>
+      <a href="#chinese">Chinese</a>
+      <a href="#pizza">Pizzas</a>
+      <a href="#maggi">Maggi</a>
+      <a href="#beverages">Beverages</a>
+      <a href="#desserts">Desserts</a>
+    </nav>
+  </header>
+
+  <!-- Burgers -->
+  <section id="burgers">
+    <h2>🍔 Burgers</h2>
+    <div class="menu">
+      <div class="card"><h3>Aloo Tikki Burger</h3><p class="price">₹49</p></div>
+      <div class="card"><h3>Veggie Victory</h3><p class="price">₹59</p></div>
+      <div class="card"><h3>Paneer Makhani</h3><p class="price">₹75</p></div>
+      <div class="card"><h3>Forkfull Special</h3><p class="price">₹85</p></div>
+      <div class="card"><h3>Paneer Cheese Bomber</h3><p class="price">₹135</p></div>
+    </div>
+  </section>
+
+  <!-- Fries -->
+  <section id="fries">
+    <h2>🍟 Fries</h2>
+    <div class="menu">
+      <div class="card"><h3>Salted Fries</h3><p class="price">₹70</p></div>
+      <div class="card"><h3>Peri Peri Fries</h3><p class="price">₹80</p></div>
+      <div class="card"><h3>Cheesy Overloaded Fries</h3><p class="price">₹90</p></div>
+      <div class="card"><h3>Indi-Tandoori Fries</h3><p class="price">₹99</p></div>
+    </div>
+  </section>
+
+  <!-- Sandwiches -->
+  <section id="sandwiches">
+    <h2>🥪 Sandwiches</h2>
+    <div class="menu">
+      <div class="card"><h3>Veg Sandwich</h3><p class="price">₹69</p></div>
+      <div class="card"><h3>Corn Sandwich</h3><p class="price">₹89</p></div>
+      <div class="card"><h3>Paneer Takatak</h3><p class="price">₹99</p></div>
+      <div class="card"><h3>Pizza Sandwich</h3><p class="price">₹120</p></div>
+    </div>
+  </section>
+
+  <!-- Wraps -->
+  <section id="wraps">
+    <h2>🌯 Wraps</h2>
+    <div class="menu">
+      <div class="card"><h3>Veggy Overloaded Wrap</h3><p class="price">₹69</p></div>
+      <div class="card"><h3>Paneer Wrap</h3><p class="price">₹89</p></div>
+      <div class="card"><h3>Tandoori Paneer Wrap</h3><p class="price">₹99</p></div>
+    </div>
+  </section>
+
+  <!-- Rice Bowls -->
+  <section id="rice">
+    <h2>🍲 Rice Bowls</h2>
+    <div class="menu">
+      <div class="card"><h3>Dal Makhani Bowl</h3><p class="price">₹110</p></div>
+      <div class="card"><h3>Dal Tadka Bowl</h3><p class="price">₹100</p></div>
+      <div class="card"><h3>Paneer Makhani Bowl</h3><p class="price">₹130</p></div>
+    </div>
+  </section>
+
+  <!-- Main Course -->
+  <section id="main">
+    <h2>🍛 Main Course</h2>
+    <div class="menu">
+      <div class="card"><h3>Dal Makhani</h3><p class="price">₹200</p></div>
+      <div class="card"><h3>Shahi Paneer</h3><p class="price">₹230</p></div>
+      <div class="card"><h3>Kadhai Paneer</h3><p class="price">₹250</p></div>
+    </div>
+  </section>
+
+  <!-- Chinese -->
+  <section id="chinese">
+    <h2>🥡 Chinese</h2>
+    <div class="menu">
+      <div class="card"><h3>Veg Noodles</h3><p class="price">₹70</p></div>
+      <div class="card"><h3>Schezwan Noodles</h3><p class="price">₹95</p></div>
+      <div class="card"><h3>Paneer Momos (8 pcs)</h3><p class="price">₹110</p></div>
+      <div class="card"><h3>Veg Kurkure Momos</h3><p class="price">₹160</p></div>
+    </div>
+  </section>
+
+  <!-- Pizza -->
+  <section id="pizza">
+    <h2>🍕 Pizzas</h2>
+    <div class="menu">
+      <div class="card"><h3>Margherita Pizza</h3><p class="price">₹90</p></div>
+      <div class="card"><h3>Paneer Tikka Pizza</h3><p class="price">₹145</p></div>
+      <div class="card"><h3>Peri Peri Paneer Pizza</h3><p class="price">₹160</p></div>
+    </div>
+  </section>
+
+  <!-- Maggi -->
+  <section id="maggi">
+    <h2>🍜 Maggi</h2>
+    <div class="menu">
+      <div class="card"><h3>Plain Maggi</h3><p class="price">₹40</p></div>
+      <div class="card"><h3>Double Masala Maggi</h3><p class="price">₹60</p></div>
+      <div class="card"><h3>Cheese Maggi</h3><p class="price">₹70</p></div>
+    </div>
+  </section>
+
+  <!-- Beverages -->
+  <section id="beverages">
+    <h2>🥤 Beverages</h2>
+    <div class="menu">
+      <div class="card"><h3>Masala Tea</h3><p class="price">₹70</p></div>
+      <div class="card"><h3>Hot Coffee</h3><p class="price">₹75</p></div>
+      <div class="card"><h3>Oreo Shake</h3><p class="price">₹100</p></div>
+    </div>
+  </section>
+
+  <!-- Desserts -->
+  <section id="desserts">
+    <h2>🍩 Desserts</h2>
+    <div class="menu">
+      <div class="card"><h3>Walnut Brownie</h3><p class="price">₹70</p></div>
+      <div class="card"><h3>Choco Lava Cup</h3><p class="price">₹70</p></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>📍 Bidholi Chowk, Opp Woodstock Hostel | 📞 9528276454</p>
+    <p>Free Delivery on orders above ₹150</p>
+    <p>© 2025 Forkfull Café. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
